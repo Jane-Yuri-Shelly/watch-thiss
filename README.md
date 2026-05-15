@@ -11,3 +11,6 @@ pls watch this
 
 
 iwec. pls.   you can take inspo of my skins.     pls dont copy my skins ^_^
+
+
+always c*h on pt, sometimes i put on my name dniup ^_^
